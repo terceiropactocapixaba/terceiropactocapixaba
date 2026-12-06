@@ -1,16 +1,21 @@
-## Hi there 👋
+# O Terceiro Pacto Capixaba
 
-<!--
-**terceiropactocapixaba/terceiropactocapixaba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Da estabilidade conquistada ao futuro do ES500**
 
-Here are some ideas to get you started:
+Livro de Nésio Fernandes de Medeiros Junior. Primeira edição, 2026, Editora Cousa.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+O livro trata de democracia, direitos e desenvolvimento no Espírito Santo, tendo o ES500 como horizonte, em três eixos: o Estado, os direitos e o futuro.
+
+## Baixe o livro
+
+**[Baixar a versão digital (PDF)](https://github.com/terceiropactocapixaba/livro/releases/latest)**
+
+Acesso aberto e gratuito. Leia e compartilhe à vontade.
+
+## Livro impresso
+
+Disponível no [Mercado Livre](https://www.mercadolivre.com.br/o-terceiro-pacto-capixaba-nesio-fernandes-livro/up/MLBU6104326094?pdp_filters=item_id%3AMLB5629606083).
+
+## Site do livro
+
+[terceiropactocapixaba.com.br](https://terceiropactocapixaba.com.br/)
